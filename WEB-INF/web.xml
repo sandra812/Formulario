@@ -1,0 +1,35 @@
+<web-app>
+
+    <!-- Registro -->
+    <servlet>
+        <servlet-name>registro</servlet-name>
+        <servlet-class>registro</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>registro</servlet-name>
+        <url-pattern>/registro</url-pattern>
+    </servlet-mapping>
+
+    <!-- Eliminar -->
+    <servlet>
+        <servlet-name>eliminar</servlet-name>
+        <servlet-class>eliminar</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>eliminar</servlet-name>
+        <url-pattern>/eliminar</url-pattern>
+    </servlet-mapping>
+
+    <!-- Actualizar -->
+     <servlet>
+        <servlet-name>actualizar</servlet-name>
+        <servlet-class>actualizar</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>actualizar</servlet-name>
+        <url-pattern>/actualizar</url-pattern>
+    </servlet-mapping>
+</web-app>
